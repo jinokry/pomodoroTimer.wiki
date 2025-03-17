@@ -17,10 +17,10 @@ Clone this repository:
 git clone <your-repo-url>
 cd pomodoro-timer
 
-** Install dependencies:**
+Install dependencies:
 
 npm install
-**Start the development server:**
+Start the development server:
 npm start
 **Usage**
 Click the Start button to begin the timer.
