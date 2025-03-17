@@ -16,6 +16,7 @@ Clone this repository:
 
 git clone <your-repo-url>
 cd pomodoro-timer
+
 ** Install dependencies:**
 
 npm install
